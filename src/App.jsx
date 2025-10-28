@@ -11,6 +11,7 @@ function App() {
   return (
     <>
       <Routes>
+          <Route path="/" element={<TravelExpenseForm />} />
           <Route path="/travel" element={<TravelExpenseForm />} />
           <Route path="*" element={<div>404 Not Found</div>} />
         </Routes>

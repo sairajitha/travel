@@ -90,7 +90,7 @@ export default function Navbar() {
               Reports
             </a>
             <a href="#" className="text-gray-700 hover:text-blue-600 font-medium">
-              Contact
+              Contact.
             </a>
           </div>
         </div>
